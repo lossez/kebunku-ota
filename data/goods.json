@@ -1,0 +1,5 @@
+[
+  {"id": "kayu_bakar", "name": "Kayu bakar", "level": 20, "sell": 12, "xp": 1, "icon": "kayubakar", "unit": "ikat", "source": "tree"},
+  {"id": "tanah_liat", "name": "Tanah liat", "level": 27, "sell": 45, "xp": 25, "icon": "tanahliat", "unit": "bongkah", "source": "mine"},
+  {"id": "emas", "name": "Bijih emas", "level": 27, "sell": 150, "xp": 25, "icon": "emas", "unit": "bongkah", "source": "mine"}
+]

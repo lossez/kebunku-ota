@@ -1,0 +1,31 @@
+{
+  "id": "tambang",
+  "name": "Tambang mineral",
+  "level": 27,
+  "cost": 10000,
+  "icon": "t_tambang",
+  "refill_sec": 900,
+  "spot": [
+    1105,
+    1518
+  ],
+  "size": 180,
+  "tools": [
+    {
+      "id": "beliung",
+      "name": "Beliung",
+      "icon": "beliung",
+      "gives": "emas",
+      "max": 3,
+      "refill": 1
+    },
+    {
+      "id": "sekop",
+      "name": "Sekop",
+      "icon": "sekop",
+      "gives": "tanah_liat",
+      "max": 6,
+      "refill": 2
+    }
+  ]
+}

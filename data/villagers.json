@@ -1,0 +1,598 @@
+[
+  {
+    "id": "sari",
+    "name": "Bu Sari",
+    "portrait": "sari",
+    "thanks": "Segar sekali! Kakekmu dulu juga selalu antar sendiri.",
+    "stories": [
+      {
+        "title": "Mangkuk biru",
+        "text": "Mangkuk ini milik kakekmu. Setiap pagi ia datang, minta wedang jahe, lalu duduk di bangku dekat jendela.\n\nKatanya, wedang paling enak dibuat dari jahe yang dicabut sambil bersiul. Waktu itu saya tertawa.\n\nTapi tadi pagi saya dengar kamu bersiul di kebun. Nah, sekarang mangkuknya untuk kamu."
+      },
+      {
+        "title": "Resep yang hilang satu baris",
+        "text": "Saya masih menyimpan resep jamu tulisan tangan kakekmu. Baris terakhirnya luntur kena air.\n\nBertahun-tahun saya coba menebaknya. Madu? Serai? Semuanya salah.\n\nKemarin saya cicipi jamumu, dan baru sadar. Baris itu pasti berbunyi: buatlah untuk seseorang."
+      },
+      {
+        "title": "Kursi dekat jendela",
+        "text": "Bangku dekat jendela itu tidak pernah saya jual, walaupun catnya sudah mengelupas.\n\nHari ini warung penuh, dan ada anak muda bertanya apakah kursinya kosong. Saya hampir bilang tidak.\n\nLalu saya ingat kakekmu paling tidak suka melihat kursi menganggur. Jadi saya persilakan. Datanglah kapan-kapan, kita duduk bertiga."
+      }
+    ],
+    "orders": [
+      {
+        "id": "sari_1",
+        "line": "Padi baru selalu pulen. Minta sedikit, ya.",
+        "items": {
+          "padi": 4
+        }
+      },
+      {
+        "id": "sari_2",
+        "line": "Telur buat sarapan tamu. Yang besar, kalau ada.",
+        "items": {
+          "telur": 2
+        }
+      },
+      {
+        "id": "sari_3",
+        "line": "Jagung muda enak direbus. Buat camilan warung.",
+        "items": {
+          "jagung": 4
+        }
+      },
+      {
+        "id": "sari_4",
+        "line": "Stok tepung saya habis pagi ini.",
+        "items": {
+          "tepung_beras": 1
+        }
+      },
+      {
+        "id": "sari_5",
+        "line": "Kedelainya mau saya buat tempe.",
+        "items": {
+          "kedelai": 3
+        }
+      },
+      {
+        "id": "sari_6",
+        "line": "Santan segar itu beda. Rasanya sampai ke hati.",
+        "items": {
+          "santan": 1
+        }
+      },
+      {
+        "id": "sari_7",
+        "line": "Ada yang batuk di warung. Wedang jahenya satu.",
+        "items": {
+          "wedang_jahe": 1
+        }
+      },
+      {
+        "id": "sari_8",
+        "line": "Krim susu buat kue ulang tahun. Rahasia, ya.",
+        "items": {
+          "krim_susu": 1
+        }
+      },
+      {
+        "id": "sari_9",
+        "line": "Pelanggan minta nasi goreng kakekmu. Bisa?",
+        "items": {
+          "nasi_goreng": 1
+        }
+      },
+      {
+        "id": "sari_10",
+        "line": "Bumbu dapur menipis. Bawangnya yang banyak.",
+        "items": {
+          "bawang": 4,
+          "jahe": 2
+        }
+      },
+      {
+        "id": "sari_101",
+        "line": "Ikan bakar untuk tamu dari jauh. Bumbunya meresap, ya.",
+        "items": {
+          "ikan_bakar": 1
+        }
+      },
+      {
+        "id": "sari_102",
+        "line": "Taplak lama sudah tipis. Aku perlu kain katun.",
+        "items": {
+          "kain_katun": 1
+        }
+      },
+      {
+        "id": "sari_103",
+        "line": "Minyak bunga matahari dua botol, buat dapur dan buat Ijah.",
+        "items": {
+          "minyak": 2
+        }
+      },
+      {
+        "id": "sari_104",
+        "line": "Sabun susu untuk kamar tamu. Biar betah.",
+        "items": {
+          "sabun": 1
+        }
+      },
+      {
+        "id": "sari_105",
+        "line": "Lilin aromaterapi, untuk malam yang sepi.",
+        "items": {
+          "lilin": 1,
+          "madu": 1
+        }
+      },
+      {
+        "id": "sari_106",
+        "line": "Pralin madu buat ulang tahun pernikahan tetangga.",
+        "items": {
+          "pralin": 1
+        }
+      },
+      {
+        "id": "sari_107",
+        "line": "Gaun sutranya untuk keponakanku. Dia menikah bulan depan!",
+        "items": {
+          "gaun": 1
+        }
+      },
+      {
+        "id": "sari_108",
+        "line": "Teras butuh pengharum. Vanila dan mawar, cocok kan?",
+        "items": {
+          "vanila": 3,
+          "mawar": 3
+        }
+      },
+      {
+        "id": "sari_109",
+        "line": "Mentega segar dua potong, mau bikin kue tipis.",
+        "items": {
+          "mentega": 2
+        }
+      },
+      {
+        "id": "sari_110",
+        "line": "Croissant almond untuk sarapan tamu kota.",
+        "items": {
+          "croissant": 2
+        }
+      },
+      {
+        "id": "sari_111",
+        "line": "Kue kayu manis. Wanginya saja sudah bikin kenyang.",
+        "items": {
+          "kue_kayu_manis": 1
+        }
+      },
+      {
+        "id": "sari_112",
+        "line": "Balm untuk pundak yang pegal. Dua toples.",
+        "items": {
+          "balm": 2
+        }
+      },
+      {
+        "id": "sari_113",
+        "line": "Lobster saus rempah, tamuku menunggu dari pagi!",
+        "items": {
+          "lobster_saus": 1
+        }
+      },
+      {
+        "id": "sari_114",
+        "line": "Matcha rempah dua cangkir, kita minum di teras.",
+        "items": {
+          "matcha": 2
+        }
+      },
+      {
+        "id": "sari_115",
+        "line": "Parfum mawar biru. Katanya cuma ada di kebunmu.",
+        "items": {
+          "parfum_biru": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "karto",
+    "name": "Pak Karto",
+    "portrait": "karto",
+    "thanks": "Bagus semua. Nanti saya bantu kalau pagarmu rusak.",
+    "stories": [
+      {
+        "title": "Paku bengkok",
+        "text": "Lihat pagar itu? Pakunya bengkok semua. Itu hasil kerja kakekmu.\n\nSaya tukang kayu, jadi saya gatal ingin memperbaikinya. Dia melarang. Katanya, pagar yang terlalu lurus membuat ayam sungkan.\n\nSampai sekarang saya tidak tahu dia bercanda atau tidak. Tapi ayam di sini memang tidak ada yang sungkan."
+      },
+      {
+        "title": "Utang satu cangkul",
+        "text": "Dulu saya meminjam cangkul kakekmu. Cangkulnya patah di hari pertama.\n\nSaya takut mengaku, jadi setiap minggu saya datang membantu apa saja. Sepuluh tahun lamanya.\n\nSuatu hari dia tertawa dan bilang sudah tahu sejak awal. Dia hanya senang ada teman mengobrol. Cangkulnya masih saya simpan, patahnya juga."
+      },
+      {
+        "title": "Lampu di padang",
+        "text": "Kakekmu memasang lampu di padang, satu demi satu, supaya orang yang pulang malam tidak tersesat.\n\nSetelah dia pergi, saya yang menyalakannya. Lutut saya makin protes, tapi tidak apa-apa.\n\nTadi malam saya lihat lampunya sudah menyala sebelum saya sampai. Itu kamu, ya? Terima kasih. Malam ini saya tidur lebih awal."
+      }
+    ],
+    "orders": [
+      {
+        "id": "karto_1",
+        "line": "Nasi hangat cukup buat saya. Minta padinya.",
+        "items": {
+          "padi": 6
+        }
+      },
+      {
+        "id": "karto_2",
+        "line": "Jagung bakar paling enak sambil lihat bintang.",
+        "items": {
+          "jagung": 3,
+          "padi": 2
+        }
+      },
+      {
+        "id": "karto_3",
+        "line": "Ayam saya mogok. Boleh minta telurmu?",
+        "items": {
+          "telur": 3
+        }
+      },
+      {
+        "id": "karto_4",
+        "line": "Pakan ayam saya habis. Pinjam dulu, ya.",
+        "items": {
+          "pakan_ayam": 2
+        }
+      },
+      {
+        "id": "karto_5",
+        "line": "Jahe buat lutut. Lututnya yang minta, bukan saya.",
+        "items": {
+          "jahe": 4
+        }
+      },
+      {
+        "id": "karto_6",
+        "line": "Susu kambing bikin tulang kuat. Tulang saya perlu itu.",
+        "items": {
+          "susu_kambing": 2
+        }
+      },
+      {
+        "id": "karto_7",
+        "line": "Jamu kunyit dua. Satu buat saya, satu buat nanti.",
+        "items": {
+          "jamu_kunyit": 2
+        }
+      },
+      {
+        "id": "karto_8",
+        "line": "Kelapa buat menyambut tamu. Dibelah sendiri juga bisa.",
+        "items": {
+          "kelapa": 2
+        }
+      },
+      {
+        "id": "karto_9",
+        "line": "Malam ini ronda. Tehnya satu, biar melek.",
+        "items": {
+          "teh_melati": 1
+        }
+      },
+      {
+        "id": "karto_10",
+        "line": "Cabainya sedikit saja. Sedikit versi saya itu tiga.",
+        "items": {
+          "cabai": 3
+        }
+      },
+      {
+        "id": "karto_101",
+        "line": "Jala sudah kubereskan. Minta ikannya tiga ekor.",
+        "items": {
+          "ikan": 3
+        }
+      },
+      {
+        "id": "karto_102",
+        "line": "Kapas buat isi bantal tua. Empat genggam.",
+        "items": {
+          "kapas": 4
+        }
+      },
+      {
+        "id": "karto_103",
+        "line": "Sweter wol. Sawah makin dingin kalau malam.",
+        "items": {
+          "sweter": 1
+        }
+      },
+      {
+        "id": "karto_104",
+        "line": "Madu sesendok tiap pagi. Itu rahasia saya.",
+        "items": {
+          "madu": 3
+        }
+      },
+      {
+        "id": "karto_105",
+        "line": "Kopi susu, jangan terlalu manis.",
+        "items": {
+          "kopi_susu": 1
+        }
+      },
+      {
+        "id": "karto_106",
+        "line": "Lulur kopi. Bukan buat saya. Buat istri.",
+        "items": {
+          "lulur_kopi": 1
+        }
+      },
+      {
+        "id": "karto_107",
+        "line": "Cokelat batang, buat bekal jaga sawah.",
+        "items": {
+          "cokelat": 2
+        }
+      },
+      {
+        "id": "karto_108",
+        "line": "Susu sapi tiga botol, cucu datang.",
+        "items": {
+          "susu_sapi": 3
+        }
+      },
+      {
+        "id": "karto_109",
+        "line": "Alpukat yang mentega. Jangan yang keras.",
+        "items": {
+          "alpukat": 4
+        }
+      },
+      {
+        "id": "karto_110",
+        "line": "Syal alpaka untuk leher tua ini.",
+        "items": {
+          "syal": 1
+        }
+      },
+      {
+        "id": "karto_111",
+        "line": "Tebu buat teman jaga malam.",
+        "items": {
+          "tebu": 6
+        }
+      },
+      {
+        "id": "karto_112",
+        "line": "Sup jamur krim. Hangatnya sampai lutut.",
+        "items": {
+          "sup_jamur": 1
+        }
+      },
+      {
+        "id": "karto_113",
+        "line": "Pot keramik baru. Yang lama dipakai kucing.",
+        "items": {
+          "pot_keramik": 2
+        }
+      },
+      {
+        "id": "karto_114",
+        "line": "Pala dua genggam, buat minyak gosok.",
+        "items": {
+          "pala": 3
+        }
+      },
+      {
+        "id": "karto_115",
+        "line": "Cincin mutiara. Lima puluh tahun menikah, masa tidak.",
+        "items": {
+          "cincin": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "dina",
+    "name": "Dina",
+    "portrait": "dina",
+    "thanks": "Horeee! Kelincinya aku kasih nama seperti kamu.",
+    "stories": [
+      {
+        "title": "Kelinci bernama Kol",
+        "text": "Aku mau cerita rahasia. Kelinciku yang kedua namanya Kol.\n\nYang pertama namanya Wortel, dan dia marah karena namanya sama dengan makanannya. Jadi aku pikir yang kedua harus adil.\n\nSekarang dua-duanya marah. Kata Ibu, kelinci memang mukanya begitu."
+      },
+      {
+        "title": "Peta harta karun",
+        "text": "Aku menemukan peta di buku sekolah. Ada tanda silang di dekat kebunmu!\n\nAku menggali sampai sore. Ketemunya kaleng biskuit, isinya kelereng dan surat. Tulisannya: untuk siapa pun yang cukup penasaran.\n\nItu tulisan kakekmu. Kelerengnya aku bagi dua, ya. Kamu yang hijau, aku yang biru, soalnya yang biru lebih bagus."
+      },
+      {
+        "title": "Nanti kalau aku besar",
+        "text": "Bu Guru bertanya, kalau sudah besar mau jadi apa. Teman-temanku menjawab dokter, pilot, dan penyanyi.\n\nAku bilang mau jadi kamu. Semua tertawa, tapi Bu Guru tidak.\n\nJadi nanti kalau aku besar, boleh aku menanam di petak paling ujung? Yang kecil saja. Aku bawa wortel sendiri."
+      }
+    ],
+    "orders": [
+      {
+        "id": "dina_1",
+        "line": "Burung di jendela lapar. Minta padi sedikit!",
+        "items": {
+          "padi": 3
+        }
+      },
+      {
+        "id": "dina_2",
+        "line": "Telurnya mau aku gambar mukanya.",
+        "items": {
+          "telur": 1
+        }
+      },
+      {
+        "id": "dina_3",
+        "line": "Kelinciku bosan rumput. Jagung boleh?",
+        "items": {
+          "jagung": 2
+        }
+      },
+      {
+        "id": "dina_4",
+        "line": "Ibu bikin kue. Aku yang bawa tepungnya!",
+        "items": {
+          "tepung_beras": 1
+        }
+      },
+      {
+        "id": "dina_5",
+        "line": "Wortel! Wortel! Kelinciku sudah baris.",
+        "items": {
+          "wortel": 4
+        }
+      },
+      {
+        "id": "dina_6",
+        "line": "Minum susu biar cepat tinggi. Satu dulu.",
+        "items": {
+          "susu_kambing": 1
+        }
+      },
+      {
+        "id": "dina_7",
+        "line": "Melati buat Bu Guru. Beliau ulang tahun.",
+        "items": {
+          "melati": 3
+        }
+      },
+      {
+        "id": "dina_8",
+        "line": "Wol buat syal kelinci. Kecil saja, kok.",
+        "items": {
+          "wol": 1
+        }
+      },
+      {
+        "id": "dina_9",
+        "line": "Kunyitnya buat mewarnai telur. Bagus, lho.",
+        "items": {
+          "kunyit": 2,
+          "telur": 1
+        }
+      },
+      {
+        "id": "dina_10",
+        "line": "Bekal besok nasi goreng. Aku sudah janji ke teman.",
+        "items": {
+          "nasi_goreng": 1
+        }
+      },
+      {
+        "id": "dina_101",
+        "line": "Mawar buat Bu Guru! Yang merah semua.",
+        "items": {
+          "mawar": 4
+        }
+      },
+      {
+        "id": "dina_102",
+        "line": "Bunga matahari lima, mau kubuat mahkota.",
+        "items": {
+          "bunga_matahari": 5
+        }
+      },
+      {
+        "id": "dina_103",
+        "line": "Lilin lebah. Aku mau lihat segi enamnya.",
+        "items": {
+          "lilin_lebah": 2
+        }
+      },
+      {
+        "id": "dina_104",
+        "line": "Kain sutra buat jubah pahlawan. Sedikit saja.",
+        "items": {
+          "kain_sutra": 1
+        }
+      },
+      {
+        "id": "dina_105",
+        "line": "Parfum mawar, hadiah buat Ibu. Jangan bilang-bilang.",
+        "items": {
+          "parfum_mawar": 1
+        }
+      },
+      {
+        "id": "dina_106",
+        "line": "Bulu kelinci buat topi. Kelincinya tidak apa-apa, kan?",
+        "items": {
+          "bulu_kelinci": 2
+        }
+      },
+      {
+        "id": "dina_107",
+        "line": "Gelato stroberi! Dua! Satu buat kucingku.",
+        "items": {
+          "gelato": 2
+        }
+      },
+      {
+        "id": "dina_108",
+        "line": "Es krim vanila habis pulang sekolah.",
+        "items": {
+          "eskrim_vanila": 1
+        }
+      },
+      {
+        "id": "dina_109",
+        "line": "Pai stroberi. Aku sudah siapkan sendok.",
+        "items": {
+          "pai": 1
+        }
+      },
+      {
+        "id": "dina_110",
+        "line": "Es krim alpukat cokelat, yang katanya ajaib itu.",
+        "items": {
+          "eskrim_alpukat": 1
+        }
+      },
+      {
+        "id": "dina_111",
+        "line": "Teh chamomile buat Ibu, biar tidurnya nyenyak.",
+        "items": {
+          "teh_chamomile": 1
+        }
+      },
+      {
+        "id": "dina_112",
+        "line": "Bantal bulu angsa. Yang lama sudah jadi bahan perang.",
+        "items": {
+          "bantal": 1
+        }
+      },
+      {
+        "id": "dina_113",
+        "line": "Mangga empat! Buat rujak satu kelas.",
+        "items": {
+          "mangga": 4
+        }
+      },
+      {
+        "id": "dina_114",
+        "line": "Sorbet mangga dua, panasnya kebangetan.",
+        "items": {
+          "sorbet": 2
+        }
+      },
+      {
+        "id": "dina_115",
+        "line": "Bros mawar biru buat pentas seni. Aku jadi ratunya!",
+        "items": {
+          "bros": 1
+        }
+      }
+    ]
+  }
+]

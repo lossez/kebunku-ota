@@ -1,0 +1,6 @@
+[
+  {"id": "ijah", "name": "Nenek Ijah", "portrait": "p_ijah", "lines": ["Cucuku mau datang. Ada yang segar?", "Nenek jalan kaki ke sini, lho.", "Yang empuk saja, ya. Gigi Nenek tinggal sedikit."]},
+  {"id": "bayu", "name": "Mas Bayu", "portrait": "p_bayu", "lines": ["Buat bekal naik gunung, nih.", "Motorku mogok, untung dekat warungmu.", "Istriku titip belanja. Semoga tidak salah."]},
+  {"id": "rini", "name": "Bu Rini", "portrait": "p_rini", "lines": ["Mau masak untuk acara desa.", "Murid-murid saya suka masakan begini.", "Kata Bu Sari, di sini paling segar."]},
+  {"id": "dina", "name": "Dina", "portrait": "p_dina", "lines": ["Ibu suruh belanja. Kembaliannya buat aku!", "Aku hafal daftarnya, tidak perlu dicatat.", "Kelinciku ikut menunggu di luar."]}
+]

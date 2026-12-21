@@ -1,0 +1,180 @@
+{
+  "xp_to_next": [
+    30,
+    30,
+    60,
+    100,
+    140,
+    190,
+    250,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900,
+    1050,
+    1200,
+    1400,
+    1600,
+    1850,
+    2100,
+    2400,
+    2700,
+    3000,
+    3300,
+    3600,
+    3900,
+    4200,
+    4600,
+    5000
+  ],
+  "notes": [
+    {
+      "level": 2,
+      "who": "karto",
+      "text": "Jagungnya jangan dijual semua. Digiling dengan padi, ayammu pasti suka."
+    },
+    {
+      "level": 3,
+      "who": "sari",
+      "text": "Dapur bumbu kakekmu masih kokoh. Tepung berasnya dulu paling halus."
+    },
+    {
+      "level": 4,
+      "who": "dina",
+      "text": "Kambing! Yang ini jangan dikasih nama Wortel, ya."
+    },
+    {
+      "level": 5,
+      "who": "sari",
+      "text": "Warungnya buka lagi! Dulu kakekmu jualan sambil bersiul."
+    },
+    {
+      "level": 6,
+      "who": "karto",
+      "text": "Rumah jamu di padang itu sudah lama dingin. Nyalakan lagi tungkunya."
+    },
+    {
+      "level": 7,
+      "who": "sari",
+      "text": "Panenmu makin bagus. Kalau rajin disiram, bisa dapat bintang."
+    },
+    {
+      "level": 8,
+      "who": "dina",
+      "text": "Melatinya wangi sampai ke sekolah. Bu Guru tanya itu dari mana."
+    },
+    {
+      "level": 9,
+      "who": "karto",
+      "text": "Restorannya siap dibuka. Saya pesan nasi goreng, jangan terlalu pedas."
+    },
+    {
+      "level": 10,
+      "who": "karto",
+      "text": "Jalan ke pesisir sudah kubersihkan. Di bawah sana ada ladang, kolam, dan dermaga tua."
+    },
+    {
+      "level": 11,
+      "who": "sari",
+      "text": "Kain buatan kakekmu dulu dipakai satu desa. Aku masih simpan satu."
+    },
+    {
+      "level": 12,
+      "who": "dina",
+      "text": "Bunga mataharinya lebih tinggi dari aku! Minyaknya juga harum."
+    },
+    {
+      "level": 13,
+      "who": "sari",
+      "text": "Lavendernya wangi sekali. Bikin lilin, yuk, buat malam yang tenang."
+    },
+    {
+      "level": 14,
+      "who": "dina",
+      "text": "Cokelat! Eh, ulat sutranya juga lucu. Tapi cokelat dulu."
+    },
+    {
+      "level": 15,
+      "who": "karto",
+      "text": "Kopi sudah berbuah, tiram sudah ditebar. Saya duduk dulu, menunggu dua-duanya."
+    },
+    {
+      "level": 16,
+      "who": "dina",
+      "text": "Kelincinya boleh kupeluk? Sebentar saja. Lima menit. Sepuluh."
+    },
+    {
+      "level": 17,
+      "who": "dina",
+      "text": "Gelato stroberi! Aku jadi pelanggan pertama, ya. Dan kedua."
+    },
+    {
+      "level": 18,
+      "who": "karto",
+      "text": "Susu sapi yang segar bikin mentega paling enak. Kakekmu tahu rahasianya."
+    },
+    {
+      "level": 19,
+      "who": "sari",
+      "text": "Ovennya menyala lagi. Croissant pertamamu kutunggu di teras."
+    },
+    {
+      "level": 20,
+      "who": "dina",
+      "text": "Alpaka itu domba yang lehernya kepanjangan, kan? Syalnya hangat!"
+    },
+    {
+      "level": 21,
+      "who": "sari",
+      "text": "Kayu manis dan gula tebu. Rumahku sampai ikut wangi dari dapurmu."
+    },
+    {
+      "level": 22,
+      "who": "karto",
+      "text": "Angsanya galak sedikit, tapi bulunya paling halus se-kabupaten."
+    },
+    {
+      "level": 23,
+      "who": "karto",
+      "text": "Jamur itu pemalu. Tumbuhnya lama, rasanya tidak terlupa."
+    },
+    {
+      "level": 24,
+      "who": "sari",
+      "text": "Ada tamu kota minta lobster saus rempah. Aku bilang, cuma di kebunmu."
+    },
+    {
+      "level": 25,
+      "who": "dina",
+      "text": "Pohon mangganya jangan dipanjat. Kata Pak Karto. Aku belum janji."
+    },
+    {
+      "level": 26,
+      "who": "dina",
+      "text": "Sorbet mangga buat hari panas. Semua hari panas, kan?"
+    },
+    {
+      "level": 27,
+      "who": "karto",
+      "text": "Tambang batu tua itu aman lagi. Pelan-pelan saja memaluinya."
+    },
+    {
+      "level": 28,
+      "who": "sari",
+      "text": "Pala, susu, dan daun teh dari kebunmu. Minuman ini seperti pulang."
+    },
+    {
+      "level": 29,
+      "who": "karto",
+      "text": "Botol kaca buatan sendiri. Kakekmu pasti senyum melihatnya."
+    },
+    {
+      "level": 30,
+      "who": "sari",
+      "text": "Mawar biru akhirnya mekar. Sekarang satu desa memanggilmu Sultan Kebun."
+    }
+  ]
+}

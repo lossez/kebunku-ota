@@ -1,0 +1,8 @@
+[
+  {"level": 4, "cost": 200, "plots": 3},
+  {"level": 7, "cost": 500, "plots": 3},
+  {"level": 10, "cost": 1200, "plots": 3},
+  {"level": 14, "cost": 2500, "plots": 3},
+  {"level": 18, "cost": 4500, "plots": 3},
+  {"level": 23, "cost": 7500, "plots": 3}
+]

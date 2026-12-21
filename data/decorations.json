@@ -1,0 +1,12 @@
+[
+  {"id": "lamp", "name": "Lampion bambu", "info": "Menyala saat hari gelap", "cost": 50, "size": 46, "icon": "t_lampu"},
+  {"id": "flowers", "name": "Pot bunga", "info": "Tidak perlu disiram", "cost": 60, "size": 42, "icon": "t_pot"},
+  {"id": "fence", "name": "Pagar bambu", "info": "Bisa disambung", "cost": 80, "size": 56, "icon": "t_pagar"},
+  {"id": "bench", "name": "Bale bambu", "info": "Tempat rebahan sore", "cost": 120, "size": 62, "icon": "t_bangku"},
+  {"id": "mailbox", "name": "Kotak surat", "info": "Siapa tahu ada kabar", "cost": 150, "size": 44, "icon": "t_surat"},
+  {"id": "pond", "name": "Kolam kecil", "info": "Ikannya masih malu", "cost": 250, "size": 92, "icon": "t_kolam"},
+  {"id": "gazebo", "name": "Saung", "info": "Teduh untuk berkumpul", "cost": 400, "size": 108, "icon": "t_gazebo"},
+  {"id": "windmill", "name": "Kincir air", "info": "Suaranya menenangkan", "cost": 500, "size": 108, "icon": "t_kincir"},
+  {"id": "greenhouse", "name": "Rumah kaca", "info": "Untuk Sultan Kebun", "cost": 12000, "size": 130, "icon": "t_rumah_kaca", "level": 30},
+  {"id": "golden_fountain", "name": "Air mancur emas", "info": "Untuk Sultan Kebun", "cost": 15000, "size": 120, "icon": "t_air_mancur", "level": 30}
+]

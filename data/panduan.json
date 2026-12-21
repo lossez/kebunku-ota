@@ -1,0 +1,151 @@
+{
+ "who": "karto",
+ "steps": [
+  {
+   "id": "sambut",
+   "text": "Selamat datang! Ini kebun kakekmu, sekarang giliranmu merawatnya. Saya temani sebentar, ya.",
+   "button": "Mulai"
+  },
+  {
+   "id": "panen",
+   "text": "Padinya sudah menguning. Geser jarimu di atasnya untuk memanen."
+  },
+  {
+   "id": "tanam",
+   "text": "Satu benih jadi dua padi. Ketuk petak kosong, lalu tanam 3 padi."
+  },
+  {
+   "id": "ayam",
+   "text": "Ayammu lapar. Ketuk kandangnya, lalu beri makan."
+  },
+  {
+   "id": "pesanan",
+   "text": "Bu Sari minta 4 padi. Buka papan pesanan, lalu antar.",
+   "other": "Buka papan pesanan, lalu antar yang barangnya sudah ada.",
+   "waiting": "Padinya belum cukup. Tunggu yang di petak matang, lalu panen."
+  },
+  {
+   "id": "selesai",
+   "text": "Hebat! Panen dan pesanan memberi XP untuk naik level. Di level 2, kamu bisa membuka penggilingan pakan.",
+   "button": "Siap!"
+  }
+ ],
+ "tips": [
+  {
+   "id": "giling",
+   "level": 2,
+   "target": "giling",
+   "text": "Penggilingan bisa dibuka! Padi dan jagung digiling jadi pakan, supaya ayammu tidak kehabisan."
+  },
+  {
+   "id": "bumbu",
+   "level": 3,
+   "target": "bumbu",
+   "text": "Dapur bumbu mengubah hasil panen jadi bahan masakan. Harganya jauh lebih tinggi."
+  },
+  {
+   "id": "lahan",
+   "level": 4,
+   "target": "land",
+   "text": "Semak ini bisa dibuka jadi 3 petak baru. Kambing juga sudah bisa dipelihara."
+  },
+  {
+   "id": "warung",
+   "level": 5,
+   "target": "stall",
+   "text": "Warungmu buka! Isi raknya dan atur harga. Koin paling banyak didapat dari sini."
+  },
+  {
+   "id": "siram",
+   "level": 7,
+   "target": "growing",
+   "text": "Ketuk tanaman yang sedang tumbuh untuk menyiramnya, lalu panen dalam 60 detik setelah matang untuk peluang bintang."
+  },
+  {
+   "id": "pesisir",
+   "level": 10,
+   "target": "travel",
+   "text": "Jalan ke pesisir terbuka! Di sana ada ladang baru, kolam ikan, dan dermaga."
+  },
+  {
+   "id": "kapal",
+   "level": 10,
+   "target": "dock",
+   "text": "Isi semua peti kapal untuk mendapat bahan bangunan dan voucher. Voucher bisa ditukar pupuk."
+  },
+  {
+   "id": "tambang",
+   "level": 27,
+   "target": "mine",
+   "text": "Tambang batu bisa dibuka. Emas dan tanah liatnya untuk keramik dan perhiasan."
+  },
+  {
+   "id": "penuh",
+   "level": 1,
+   "target": "stock",
+   "text": "Lumbungmu hampir penuh. Jual sebagian isinya, atau perbesar dengan bahan dari pesanan."
+  }
+ ],
+ "help": [
+  {
+   "icon": "panenpadi",
+   "title": "Menanam dan memanen",
+   "text": "Ketuk petak kosong dan pilih benih. Geser jari di atas tanaman matang untuk memanen sekaligus. Waktu tetap berjalan saat game ditutup."
+  },
+  {
+   "icon": "padi",
+   "title": "Benih",
+   "text": "Satu hasil panen dipakai sebagai satu benih dan menghasilkan dua. Sisakan sedikit, karena membeli benih lebih mahal."
+  },
+  {
+   "icon": "kelapa",
+   "title": "Pohon dan semak",
+   "text": "Bibitnya dibeli sekali dan bisa dipanen tiga kali. Pohon yang sudah tua jadi kayu bakar mulai level 20."
+  },
+  {
+   "icon": "ayam",
+   "title": "Ternak",
+   "text": "Beri pakan, tunggu, lalu ambil hasilnya. Hewan yang lapar tidak sakit, hanya berhenti memberi hasil."
+  },
+  {
+   "icon": "dapur",
+   "title": "Mengolah",
+   "text": "Tiap bangunan punya 2 slot antrean. Olahan kedua mulai setelah yang pertama selesai. Atapnya mengepul selama bekerja."
+  },
+  {
+   "icon": "papan",
+   "title": "Papan pesanan",
+   "text": "Memberi XP paling banyak dan kadang bahan bangunan. Selesaikan 3 pesanan dalam 10 menit untuk bonus tambahan. Pesanan sulit boleh diganti gratis."
+  },
+  {
+   "icon": "warung",
+   "title": "Warung",
+   "text": "Memberi koin paling banyak, mulai level 5. Harga murah menambah hati, dan hati memperbesar rakmu. Barang tetap terjual pelan-pelan saat kamu pergi."
+  },
+  {
+   "icon": "lumbung",
+   "title": "Lumbung dan gudang",
+   "text": "Lumbung menyimpan hasil panen, gudang menyimpan hasil ternak dan olahan. Perbesar dengan paku, papan kayu, dan lakban."
+  },
+  {
+   "icon": "xp",
+   "title": "Panen berbintang",
+   "text": "Mulai level 7, panen dalam 60 detik setelah matang berpeluang bintang Perak atau Emas dengan bonus koin dan XP. Siram tanaman untuk menaikkan peluangnya."
+  },
+  {
+   "icon": "t_kapal",
+   "title": "Kapal",
+   "text": "Datang ke dermaga mulai level 10. Isi semua peti sebelum berangkat untuk mendapat voucher dan bahan bangunan."
+  },
+  {
+   "icon": "pupuk",
+   "title": "Pupuk",
+   "text": "Ditukar dari voucher kapal. Ketuk tanaman yang sudah disiram untuk memakainya, lalu panen tepat waktu untuk bintang Emas."
+  },
+  {
+   "icon": "p_dina",
+   "title": "Cerita warga",
+   "text": "Setiap 5 pesanan untuk satu warga membuka satu cerita. Bacanya lewat Peta."
+  }
+ ]
+}
