@@ -1,5 +1,5 @@
 [
-  {"id": "lamp", "name": "Lampion bambu", "info": "Menyala saat hari gelap", "cost": 50, "size": 46, "icon": "t_lampu"},
+  {"id": "lamp", "name": "Lampion bambu", "info": "Menyala saat hari gelap", "cost": 50, "size": 46, "icon": "t_lampu", "light": [-27, 92, 1.0]},
   {"id": "flowers", "name": "Pot bunga", "info": "Tidak perlu disiram", "cost": 60, "size": 42, "icon": "t_pot"},
   {"id": "fence", "name": "Pagar bambu", "info": "Bisa disambung", "cost": 80, "size": 56, "icon": "t_pagar"},
   {"id": "bench", "name": "Bale bambu", "info": "Tempat rebahan sore", "cost": 120, "size": 62, "icon": "t_bangku"},
@@ -8,5 +8,22 @@
   {"id": "gazebo", "name": "Saung", "info": "Teduh untuk berkumpul", "cost": 400, "size": 108, "icon": "t_gazebo"},
   {"id": "windmill", "name": "Kincir air", "info": "Suaranya menenangkan", "cost": 500, "size": 108, "icon": "t_kincir"},
   {"id": "greenhouse", "name": "Rumah kaca", "info": "Untuk Sultan Kebun", "cost": 12000, "size": 130, "icon": "t_rumah_kaca", "level": 30},
-  {"id": "golden_fountain", "name": "Air mancur emas", "info": "Untuk Sultan Kebun", "cost": 15000, "size": 120, "icon": "t_air_mancur", "level": 30}
+  {"id": "golden_fountain", "name": "Air mancur emas", "info": "Untuk Sultan Kebun", "cost": 15000, "size": 120, "icon": "t_air_mancur", "level": 30},
+  {"id": "payung_pasar", "name": "Payung pasar", "info": "Hadiah Hari Pasar", "cost": 0, "size": 62, "icon": "t_payung_pasar", "exclusive": true},
+  {"id": "umbul_pasar", "name": "Umbul-umbul juara", "info": "Hadiah Hari Pasar", "cost": 0, "size": 40, "icon": "t_umbul_pasar", "exclusive": true},
+  {"id": "gerobak_hias", "name": "Gerobak bunga", "info": "Hadiah Hari Pasar", "cost": 0, "size": 72, "icon": "t_gerobak_hias", "exclusive": true},
+  {"id": "orang_sawah", "name": "Orang-orangan sawah", "info": "Hadiah koleksi", "cost": 0, "size": 62, "icon": "t_orang_sawah", "exclusive": true},
+  {"id": "sumur_timba", "name": "Sumur timba", "info": "Hadiah koleksi", "cost": 0, "size": 78, "icon": "t_sumur_timba", "exclusive": true},
+  {"id": "ayunan", "name": "Ayunan", "info": "Hadiah koleksi", "cost": 0, "size": 84, "icon": "t_ayunan", "exclusive": true},
+  {"id": "angkringan", "name": "Angkringan", "info": "Hadiah koleksi", "cost": 0, "size": 96, "icon": "t_angkringan", "exclusive": true},
+  {"id": "gapura_bambu", "name": "Gapura bambu", "info": "Hadiah koleksi", "cost": 0, "size": 112, "icon": "t_gapura_bambu", "exclusive": true},
+  {"id": "tugu_padi", "name": "Tugu padi emas", "info": "Hadiah 273 bintang", "cost": 0, "size": 92, "icon": "t_tugu_padi", "exclusive": true},
+  {"id": "lesung", "name": "Lesung", "info": "Hadiah Panen Raya", "cost": 0, "size": 78, "icon": "t_lesung", "exclusive": true},
+  {"id": "lumbung_mini", "name": "Lumbung mini", "info": "Hadiah Panen Raya", "cost": 0, "size": 96, "icon": "t_lumbung_mini", "exclusive": true},
+  {"id": "gunungan", "name": "Gunungan hasil bumi", "info": "Hadiah Panen Raya", "cost": 0, "size": 88, "icon": "t_gunungan", "exclusive": true},
+  {"id": "gapura_ketupat", "name": "Gapura ketupat", "info": "Hadiah Lebaran", "cost": 0, "size": 112, "icon": "t_gapura_ketupat", "exclusive": true},
+  {"id": "panjat_pinang", "name": "Panjat pinang", "info": "Hadiah Tujuh Belasan", "cost": 0, "size": 100, "icon": "t_panjat_pinang", "exclusive": true},
+  {"id": "bubu_bambu", "name": "Bubu bambu", "info": "Hadiah memancing", "cost": 0, "size": 88, "icon": "t_bubu_bambu", "exclusive": true},
+  {"id": "kolam_koi", "name": "Kolam koi", "info": "Hadiah memancing", "cost": 0, "size": 104, "icon": "t_kolam_koi", "exclusive": true},
+  {"id": "lampion_teratai", "name": "Lampion teratai", "info": "Hadiah Balai apung", "level": 40, "cost": 0, "size": 60, "icon": "t_lampion_teratai", "exclusive": true, "floats": true, "light": [-20, 110, 0.8]}
 ]

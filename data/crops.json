@@ -26,5 +26,11 @@
   {"id": "jamur_truffle", "name": "Jamur spesial", "level": 23, "grow_sec": 660, "yield": 2, "harvests": 1, "sell": 85, "xp": 19, "icon": "jamur", "mid": "jamur2", "ripe": "panenjamur"},
   {"id": "mangga", "name": "Mangga", "level": 25, "grow_sec": 540, "yield": 2, "harvests": 3, "sell": 68, "xp": 16, "icon": "mangga", "mid": "mangga2", "ripe": "panenmangga"},
   {"id": "pala", "name": "Pala", "level": 28, "grow_sec": 720, "yield": 2, "harvests": 3, "sell": 92, "xp": 21, "icon": "pala", "mid": "pala2", "ripe": "panenpala"},
-  {"id": "mawar_biru", "name": "Mawar biru", "level": 30, "grow_sec": 1200, "yield": 2, "harvests": 1, "sell": 120, "xp": 28, "icon": "mawarbiru", "mid": "mawarbiru2", "ripe": "panenmawarbiru"}
+  {"id": "mawar_biru", "name": "Mawar biru", "level": 30, "grow_sec": 1200, "yield": 2, "harvests": 1, "sell": 120, "xp": 28, "icon": "mawarbiru", "mid": "mawarbiru2", "ripe": "panenmawarbiru"},
+  {"id": "kangkung", "name": "Kangkung", "level": 31, "grow_sec": 120, "yield": 2, "harvests": 1, "sell": 20, "xp": 5, "icon": "kangkung", "mid": "kangkung2", "ripe": "panenkangkung", "unit": "ikat"},
+  {"id": "pandan", "name": "Pandan", "level": 32, "grow_sec": 480, "yield": 2, "harvests": 3, "sell": 62, "xp": 14, "icon": "pandan", "mid": "pandan2", "ripe": "panenpandan", "unit": "ikat"},
+  {"id": "teratai", "name": "Teratai", "level": 34, "grow_sec": 840, "yield": 2, "harvests": 1, "sell": 98, "xp": 22, "icon": "teratai", "mid": "teratai2", "ripe": "panenteratai", "unit": "tangkai", "pond": true},
+  {"id": "tarum", "name": "Tarum", "level": 35, "grow_sec": 600, "yield": 2, "harvests": 1, "sell": 78, "xp": 18, "icon": "tarum", "mid": "tarum2", "ripe": "panentarum", "unit": "ikat"},
+  {"id": "bambu", "name": "Bambu", "level": 36, "grow_sec": 780, "yield": 2, "harvests": 3, "sell": 96, "xp": 22, "icon": "bambu", "mid": "bambu2", "ripe": "panenbambu", "unit": "batang"},
+  {"id": "anggrek", "name": "Anggrek bulan", "level": 39, "grow_sec": 1200, "yield": 2, "harvests": 1, "sell": 130, "xp": 30, "icon": "anggrek", "mid": "anggrek2", "ripe": "panenanggrek", "unit": "tangkai"}
 ]

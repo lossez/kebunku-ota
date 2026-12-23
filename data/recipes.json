@@ -49,5 +49,16 @@
   {"id": "pot_keramik", "name": "Pot keramik bunga", "place": "keramik", "level": 27, "cook_sec": 420, "items": {"tanah_liat": 3, "kayu_bakar": 1}, "sell": 290, "xp": 35, "icon": "pot", "unit": "buah"},
   {"id": "cincin", "name": "Cincin mutiara emas", "place": "keramik", "level": 27, "cook_sec": 720, "items": {"emas": 1, "mutiara": 1}, "sell": 690, "xp": 78, "icon": "cincin", "unit": "buah"},
   {"id": "botol_kaca", "name": "Botol kaca", "place": "keramik", "level": 29, "cook_sec": 180, "items": {"tanah_liat": 1, "kayu_bakar": 1}, "sell": 70, "xp": 9, "icon": "botolkaca", "unit": "buah"},
-  {"id": "bros", "name": "Bros mawar biru", "place": "keramik", "level": 30, "cook_sec": 900, "items": {"emas": 1, "mawar_biru": 1, "sutra": 1}, "sell": 950, "xp": 105, "icon": "bros", "unit": "buah"}
+  {"id": "bros", "name": "Bros mawar biru", "place": "keramik", "level": 30, "cook_sec": 900, "items": {"emas": 1, "mawar_biru": 1, "sutra": 1}, "sell": 950, "xp": 105, "icon": "bros", "unit": "buah"},
+  {"id": "tumis_kangkung", "name": "Tumis kangkung", "place": "restoran", "level": 31, "cook_sec": 240, "items": {"kangkung": 4, "bawang": 2, "cabai": 1}, "sell": 250, "xp": 29, "icon": "tumiskangkung", "unit": "piring"},
+  {"id": "tikar_pandan", "name": "Tikar pandan", "place": "anyam", "level": 32, "cook_sec": 480, "items": {"pandan": 4}, "sell": 400, "xp": 46, "icon": "tikarpandan", "unit": "lembar"},
+  {"id": "bolu_pandan", "name": "Bolu pandan", "place": "oven", "level": 32, "cook_sec": 480, "items": {"tepung_beras": 2, "pandan": 2, "telur": 2, "sirup": 1}, "sell": 480, "xp": 56, "icon": "bolupandan", "unit": "loyang"},
+  {"id": "telur_asin", "name": "Telur asin", "place": "bumbu", "level": 33, "cook_sec": 420, "items": {"telur_bebek": 2, "tanah_liat": 1}, "sell": 400, "xp": 46, "icon": "telurasin", "unit": "butir"},
+  {"id": "teh_teratai", "name": "Teh teratai", "place": "kafe", "level": 34, "cook_sec": 360, "items": {"teratai": 2, "madu": 1}, "sell": 430, "xp": 50, "icon": "tehteratai", "unit": "cangkir"},
+  {"id": "batik_tarum", "name": "Batik tarum", "place": "batik", "level": 35, "cook_sec": 720, "items": {"kain_katun": 1, "lilin_lebah": 1, "tarum": 3}, "sell": 720, "xp": 82, "icon": "batiktarum", "unit": "lembar"},
+  {"id": "dadih", "name": "Dadih", "place": "kafe", "level": 36, "cook_sec": 480, "items": {"susu_kerbau": 2, "bambu": 1}, "sell": 660, "xp": 75, "icon": "dadih", "unit": "tabung"},
+  {"id": "layangan", "name": "Layang-layang", "place": "anyam", "level": 37, "cook_sec": 600, "items": {"bambu": 2, "sutra": 1, "tarum": 1}, "sell": 640, "xp": 72, "icon": "layangan", "unit": "buah"},
+  {"id": "angklung", "name": "Angklung", "place": "anyam", "level": 38, "cook_sec": 720, "items": {"bambu": 4, "pandan": 1}, "sell": 740, "xp": 84, "icon": "angklung", "unit": "buah"},
+  {"id": "parfum_anggrek", "name": "Parfum anggrek", "place": "sabun", "level": 39, "cook_sec": 780, "items": {"anggrek": 2, "minyak": 1, "botol_kaca": 1}, "sell": 780, "xp": 89, "icon": "parfumanggrek", "unit": "botol"},
+  {"id": "batik_anggrek", "name": "Batik anggrek", "place": "batik", "level": 40, "cook_sec": 900, "items": {"kain_sutra": 1, "lilin_lebah": 1, "tarum": 2, "anggrek": 1}, "sell": 1050, "xp": 118, "icon": "batikanggrek", "unit": "lembar"}
 ]

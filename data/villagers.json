@@ -16,6 +16,21 @@
       {
         "title": "Kursi dekat jendela",
         "text": "Bangku dekat jendela itu tidak pernah saya jual, walaupun catnya sudah mengelupas.\n\nHari ini warung penuh, dan ada anak muda bertanya apakah kursinya kosong. Saya hampir bilang tidak.\n\nLalu saya ingat kakekmu paling tidak suka melihat kursi menganggur. Jadi saya persilakan. Datanglah kapan-kapan, kita duduk bertiga."
+      },
+      {
+        "title": "Mangkuk kedua",
+        "after": 20,
+        "text": "Minggu lalu saya ke pasar, mencari kembaran mangkuk biru kakekmu. Semua penjual bilang model itu sudah tidak dibuat.\n\nPulangnya hujan, jadi saya berteduh di tukang loak. Di rak paling bawah ada satu, bibirnya gompal sedikit.\n\nSaya beli tanpa menawar. Sekarang kalau kamu datang bawa teman, tidak ada yang minum pakai gelas plastik."
+      },
+      {
+        "title": "Sekarung beras",
+        "after": 30,
+        "text": "Saya pernah tiga tahun buka warung di kota. Ramai, tapi tidak ada yang tahu nama saya.\n\nSuatu hari datang sekarung beras dari kakekmu. Di dalamnya ada kertas: kalau ini habis dan kamu belum betah, pulanglah.\n\nBeras itu cukup untuk setengah tahun. Saya habiskan dalam sebulan. Jangan bilang siapa-siapa, itu sengaja."
+      },
+      {
+        "title": "Buku resep baru",
+        "after": 45,
+        "text": "Saya menulis buku resep baru. Kali ini pakai pensil, supaya tidak luntur kena air.\n\nAnehnya, tiap mengingat resep, yang muncul malah orangnya. Wedang untuk Pak Karto, kue jahe untuk Dina, jamu untuk kakekmu.\n\nHalaman terakhir saya beri namamu, lalu saya kosongkan. Kamu masih lama di sini, kan? Nanti kita isi berdua."
       }
     ],
     "orders": [
@@ -196,6 +211,55 @@
         "items": {
           "parfum_biru": 1
         }
+      },
+      {
+        "id": "sari_116",
+        "line": "Tumis kangkung sepiring. Yang masih hijau, ya.",
+        "items": {
+          "tumis_kangkung": 1
+        }
+      },
+      {
+        "id": "sari_117",
+        "line": "Bolu pandan buat arisan. Biar semua tanya resepnya.",
+        "items": {
+          "bolu_pandan": 1
+        }
+      },
+      {
+        "id": "sari_118",
+        "line": "Teh teratai, buat sore yang tidak buru-buru.",
+        "items": {
+          "teh_teratai": 1
+        }
+      },
+      {
+        "id": "sari_119",
+        "line": "Batik biru buat taplak. Eh, sayang. Kupakai saja.",
+        "items": {
+          "batik_tarum": 1
+        }
+      },
+      {
+        "id": "sari_120",
+        "line": "Bambu empat batang. Pagar belakang sudah miring.",
+        "items": {
+          "bambu": 4
+        }
+      },
+      {
+        "id": "sari_121",
+        "line": "Anggrek bulan dua tangkai, buat meja depan.",
+        "items": {
+          "anggrek": 2
+        }
+      },
+      {
+        "id": "sari_122",
+        "line": "Batik anggrek. Aku mau rapi di pesta nanti.",
+        "items": {
+          "batik_anggrek": 1
+        }
       }
     ]
   },
@@ -216,6 +280,21 @@
       {
         "title": "Lampu di padang",
         "text": "Kakekmu memasang lampu di padang, satu demi satu, supaya orang yang pulang malam tidak tersesat.\n\nSetelah dia pergi, saya yang menyalakannya. Lutut saya makin protes, tapi tidak apa-apa.\n\nTadi malam saya lihat lampunya sudah menyala sebelum saya sampai. Itu kamu, ya? Terima kasih. Malam ini saya tidur lebih awal."
+      },
+      {
+        "title": "Papan nama miring",
+        "after": 20,
+        "text": "Papan nama Warung Kakek itu buatan saya. Saya ukur tiga kali, saya gergaji sekali. Lurus sempurna.\n\nSemalaman saya tidak bisa tidur. Rasanya seperti papan milik orang lain.\n\nPaginya saya serut lagi sampai miring sedikit. Nah, baru kelihatan punya kakekmu. Kalau ada yang mau meluruskannya, bilang tukangnya galak."
+      },
+      {
+        "title": "Gagang baru",
+        "after": 30,
+        "text": "Ingat cangkul yang patah itu? Kemarin akhirnya saya beri gagang baru.\n\nKenapa baru sekarang? Karena kalau cangkulnya utuh, utang saya lunas. Saya tidak pernah mau lunas.\n\nTapi cangkul tidak betah menganggur. Jadi ini, pakailah. Sekarang giliran kamu yang berutang. Bayarnya sama seperti saya dulu: datang, lalu mengobrol."
+      },
+      {
+        "title": "Empat puluh pertanyaan",
+        "after": 45,
+        "text": "Dina minta ikut menyalakan lampu di padang. Boleh, kata saya, asal tidak rewel. Dia tidak rewel. Dia bertanya, empat puluh kali.\n\nYang terakhir: lampunya untuk siapa, kan semua orang sudah pulang?\n\nSaya jawab, untuk orang yang belum sadar kalau ini rumahnya. Dulu itu saya. Lalu kamu. Besok entah siapa."
       }
     ],
     "orders": [
@@ -394,6 +473,48 @@
         "items": {
           "cincin": 1
         }
+      },
+      {
+        "id": "karto_116",
+        "line": "Kangkung yang banyak. Di rumah semua doyan.",
+        "items": {
+          "kangkung": 6
+        }
+      },
+      {
+        "id": "karto_117",
+        "line": "Tikar baru, buat tidur siang di pinggir sawah.",
+        "items": {
+          "tikar_pandan": 1
+        }
+      },
+      {
+        "id": "karto_118",
+        "line": "Telur asin dua. Satu buat bekal, satu buat di jalan.",
+        "items": {
+          "telur_asin": 2
+        }
+      },
+      {
+        "id": "karto_119",
+        "line": "Susu kerbau dua botol. Kentalnya bikin kuat mencangkul.",
+        "items": {
+          "susu_kerbau": 2
+        }
+      },
+      {
+        "id": "karto_120",
+        "line": "Dadih satu tabung. Makannya sambil lihat telaga.",
+        "items": {
+          "dadih": 1
+        }
+      },
+      {
+        "id": "karto_121",
+        "line": "Angklung buat ronda. Kentongannya sudah pecah.",
+        "items": {
+          "angklung": 1
+        }
       }
     ]
   },
@@ -414,6 +535,21 @@
       {
         "title": "Nanti kalau aku besar",
         "text": "Bu Guru bertanya, kalau sudah besar mau jadi apa. Teman-temanku menjawab dokter, pilot, dan penyanyi.\n\nAku bilang mau jadi kamu. Semua tertawa, tapi Bu Guru tidak.\n\nJadi nanti kalau aku besar, boleh aku menanam di petak paling ujung? Yang kecil saja. Aku bawa wortel sendiri."
+      },
+      {
+        "title": "Rapat kelinci",
+        "after": 20,
+        "text": "Wortel dan Kol sudah tidak marah lagi. Soalnya sekarang anaknya lima!\n\nAku kasih nama Padi, Jagung, Cabai, dan Telur. Kata Ibu, Telur itu nama yang aneh untuk kelinci. Tapi dia memang bulat.\n\nYang kelima diam saja di pojok sambil melihat semua orang. Mukanya paling tenang. Jadi aku namai Kakek. Boleh, kan?"
+      },
+      {
+        "title": "Kaleng kedua",
+        "after": 30,
+        "text": "Kaleng biskuit kakekmu aku kubur lagi. Isinya aku ganti: satu kelereng biru, satu gambar kelinci, dan surat.\n\nAku juga bikin petanya, supaya nanti ada yang menemukan. Petanya aku simpan di tempat paling aman.\n\nMasalahnya, aku lupa tempat amannya di mana. Kalau kamu menemukan peta yang ada noda selainya, itu punyaku."
+      },
+      {
+        "title": "Wortel pertama",
+        "after": 45,
+        "text": "Ingat petak paling ujung? Aku sudah menanam di sana. Kecil saja, seperti janjiku.\n\nYang tumbuh cuma satu wortel, dan bengkok. Kata Pak Karto, yang bengkok lebih ramah. Kata Bu Sari, panen pertama jangan dimakan sendiri.\n\nJadi aku potong lima. Kamu satu. Yang kelima aku taruh di kursi dekat jendela."
       }
     ],
     "orders": [
@@ -591,6 +727,55 @@
         "line": "Bros mawar biru buat pentas seni. Aku jadi ratunya!",
         "items": {
           "bros": 1
+        }
+      },
+      {
+        "id": "dina_116",
+        "line": "Daun pandan biar kelas wangi. Bu Guru setuju!",
+        "items": {
+          "pandan": 3
+        }
+      },
+      {
+        "id": "dina_117",
+        "line": "Telur bebek kulitnya biru! Aku mau lihat dua.",
+        "items": {
+          "telur_bebek": 2
+        }
+      },
+      {
+        "id": "dina_118",
+        "line": "Teratai dua. Aku mau lihat katak duduk di sana.",
+        "items": {
+          "teratai": 2
+        }
+      },
+      {
+        "id": "dina_119",
+        "line": "Daun tarum buat mewarnai kaus. Kausku sendiri, kok.",
+        "items": {
+          "tarum": 3
+        }
+      },
+      {
+        "id": "dina_120",
+        "line": "Layang-layang! Biar kelihatan sampai sekolah.",
+        "items": {
+          "layangan": 1
+        }
+      },
+      {
+        "id": "dina_121",
+        "line": "Angklung satu, nadanya la. Kelasku kurang itu.",
+        "items": {
+          "angklung": 1
+        }
+      },
+      {
+        "id": "dina_122",
+        "line": "Parfum anggrek buat Ibu. Yang kemarin ketahuan.",
+        "items": {
+          "parfum_anggrek": 1
         }
       }
     ]

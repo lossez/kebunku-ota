@@ -16,7 +16,8 @@
   },
   {
    "id": "ayam",
-   "text": "Ayammu lapar. Ketuk kandangnya, lalu beri makan."
+   "text": "Ayammu lapar. Ketuk kandangnya, lalu beri makan.",
+   "inside": "Ayammu lapar. Ketuk Beri makan, pakannya sudah ada."
   },
   {
    "id": "pesanan",
@@ -62,6 +63,30 @@
    "text": "Ketuk tanaman yang sedang tumbuh untuk menyiramnya, lalu panen dalam 60 detik setelah matang untuk peluang bintang."
   },
   {
+   "id": "rumah",
+   "level": 8,
+   "target": "house",
+   "text": "Lahan di selatan warung Kakek bisa jadi rumahmu sendiri. Ketuk untuk membangunnya."
+  },
+  {
+   "id": "kamar",
+   "level": 18,
+   "target": "house",
+   "text": "Rumahmu bisa punya Kamar sekarang. Masuk ke rumah, lalu ketuk Kamar di atas."
+  },
+  {
+   "id": "pendopo",
+   "level": 40,
+   "target": "house",
+   "text": "Rumahmu bisa punya Pendopo dan atap joglo. Masuk ke rumah, lalu ketuk Pendopo di atas."
+  },
+  {
+   "id": "memancing",
+   "level": 8,
+   "target": "pond",
+   "text": "Ada bayangan ikan di kolam bebek! Ketuk kolamnya untuk memancing."
+  },
+  {
    "id": "pesisir",
    "level": 10,
    "target": "travel",
@@ -78,6 +103,24 @@
    "level": 27,
    "target": "mine",
    "text": "Tambang batu bisa dibuka. Emas dan tanah liatnya untuk keramik dan perhiasan."
+  },
+  {
+   "id": "telaga",
+   "level": 31,
+   "target": "travel_north",
+   "text": "Awan di utara sudah pergi. Ada telaga di sana, dengan daun raksasa yang bisa ditanami!"
+  },
+  {
+   "id": "perahu",
+   "level": 34,
+   "target": "boats",
+   "text": "Ketuk perahunya untuk melihat tawarannya. Barangmu ditukar dengan barang lain yang nilainya sama."
+  },
+  {
+   "id": "balai",
+   "level": 37,
+   "target": "hall",
+   "text": "Balai tua di telaga bisa dibangun lagi, setahap demi setahap. Ketuk untuk memulai."
   },
   {
    "id": "penuh",
@@ -130,7 +173,17 @@
   {
    "icon": "xp",
    "title": "Panen berbintang",
-   "text": "Mulai level 7, panen dalam 60 detik setelah matang berpeluang bintang Perak atau Emas dengan bonus koin dan XP. Siram tanaman untuk menaikkan peluangnya."
+   "text": "Mulai level 7, panen dalam 60 detik setelah matang berpeluang bintang Perak atau Emas dengan bonus koin dan XP. Siram tanaman untuk menaikkan peluangnya. Kalau hujan turun, semuanya tersiram sendiri."
+  },
+  {
+   "icon": "t_rumah1",
+   "title": "Rumah",
+   "text": "Bisa dibangun mulai level 8, di selatan Warung Kakek. Ketuk Tata ruangan untuk mengisi perabotnya. Yang sudah dibeli bisa ditukar gratis. Kursi, lampu, radio, dan kucingnya bisa disentuh. Mulai level 18, Kamar bisa dibangun dari dalam rumah. Di sana petani bisa tidur dan berganti baju. Mulai level 40 ada Pendopo, tempat bermain gamelan."
+  },
+  {
+   "icon": "p_ikan_mas",
+   "title": "Memancing",
+   "text": "Ketuk kolam bebek di desa mulai level 8. Ketuk saat pelampungnya tenggelam, lalu tahan untuk menggulung dan lepas saat ikannya meronta. Tiap ikan punya waktu munculnya sendiri, lihat di Buku."
   },
   {
    "icon": "t_kapal",
@@ -143,9 +196,19 @@
    "text": "Ditukar dari voucher kapal. Ketuk tanaman yang sudah disiram untuk memakainya, lalu panen tepat waktu untuk bintang Emas."
   },
   {
+   "icon": "petak_daun1",
+   "title": "Petak apung",
+   "text": "Ada di Telaga mulai level 31. Tanahnya selalu basah, jadi tidak perlu disiram dan peluang bintangnya selalu naik. Teratai hanya bisa ditanam di sini."
+  },
+  {
+   "icon": "n_perahu1",
+   "title": "Pasar terapung",
+   "text": "Mulai level 34, perahu pedagang singgah di Telaga dan berganti tiap 2 jam. Mereka menukar barangmu dengan barang lain yang nilainya sama. Balai apung menambah banyaknya perahu."
+  },
+  {
    "icon": "p_dina",
    "title": "Cerita warga",
-   "text": "Setiap 5 pesanan untuk satu warga membuka satu cerita. Bacanya lewat Peta."
+   "text": "Antar pesanan seorang warga untuk membuka ceritanya. Bacanya lewat Peta."
   }
  ]
 }

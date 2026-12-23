@@ -1,4 +1,5 @@
 {
+  "open_level": 40,
   "xp_to_next": [
     30,
     30,
@@ -28,7 +29,17 @@
     3900,
     4200,
     4600,
-    5000
+    5000,
+    5600,
+    6400,
+    7200,
+    8100,
+    9000,
+    10000,
+    11000,
+    12100,
+    13300,
+    14600
   ],
   "notes": [
     {
@@ -175,6 +186,56 @@
       "level": 30,
       "who": "sari",
       "text": "Mawar biru akhirnya mekar. Sekarang satu desa memanggilmu Sultan Kebun."
+    },
+    {
+      "level": 31,
+      "who": "karto",
+      "text": "Saluran airmu itu asalnya dari telaga di utara. Jalannya sudah kubersihkan."
+    },
+    {
+      "level": 32,
+      "who": "sari",
+      "text": "Pandan di tepi telaga wangi sekali. Rumah anyamnya tinggal dibuka lagi."
+    },
+    {
+      "level": 33,
+      "who": "dina",
+      "text": "Bebek jalannya goyang-goyang. Aku sudah latihan, mirip sekali."
+    },
+    {
+      "level": 34,
+      "who": "sari",
+      "text": "Perahu mulai singgah di telaga. Mereka tidak mau koin, maunya tukar barang."
+    },
+    {
+      "level": 35,
+      "who": "karto",
+      "text": "Daun tarum itu hijau, tapi kainnya jadi biru. Saya juga heran."
+    },
+    {
+      "level": 36,
+      "who": "dina",
+      "text": "Kerbaunya kunamai Wortel. Akhirnya ada juga yang cocok."
+    },
+    {
+      "level": 37,
+      "who": "karto",
+      "text": "Balai di tengah telaga sudah lama roboh. Ayo dibangun lagi, sedikit-sedikit."
+    },
+    {
+      "level": 38,
+      "who": "dina",
+      "text": "Angklungku cuma satu nada. Kalau semua ikut main, baru jadi lagu."
+    },
+    {
+      "level": 39,
+      "who": "sari",
+      "text": "Anggrek bulan itu harus sabar. Tapi sekali mekar, awet sekali."
+    },
+    {
+      "level": 40,
+      "who": "sari",
+      "text": "Sawah, pesisir, sekarang telaga. Kakekmu pasti bangga, Juragan Telaga."
     }
   ]
 }

@@ -1,26 +1,26 @@
 {
-  "app_version": "0.13.1",
-  "download_url": "https://github.com/lossez/kebunku-ota",
+  "app_version": "0.18.0",
+  "download_url": "https://github.com/lossez/kebunku-ota/releases/download/v0.18.0/kebunku-0.18.0.apk",
   "data_version": 1,
   "base_url": "https://lossez.github.io/kebunku-ota/data/",
   "files": {
     "crops.json": {
-      "sha256": "556d992ca52cd63afcbd1ea2bdb58762be3a2dd9bacea6cf1bf16787e6468263"
+      "sha256": "a03b63764802b4701ffe7385ef422e4dfa05e41715016b8459976a20926ffb10"
     },
     "animals.json": {
-      "sha256": "f4373379e23a919fa52ffe3f22195203416c59f4b0043e425cc4451717c23d70"
+      "sha256": "3ff1dc76ded98ab0ac08cc8373ee7433da278c068c924a3ec36a22a70f1a47b3"
     },
     "recipes.json": {
-      "sha256": "b5a26b8ced023f3c39a6e2a19d991153aac28d6b4784376575602a8f5eff2d8f"
+      "sha256": "8710bae1f6be32313f815667eac55816742620a55749e08246bffe5b04bdce70"
     },
     "machines.json": {
-      "sha256": "f96fbad8345cd34ecee612822753dba17ce38bcf8549261967958eb83cd28270"
+      "sha256": "a3a1811e7137cc901ec1181a4d9ffe7bbc805efff208f7576b7734c05d7f220e"
     },
     "levels.json": {
-      "sha256": "c36039eb832f3cf6a47a38f45453ce9dd2bebba3c58ff95f677e270864fc49b9"
+      "sha256": "2af448041c51b469c34a1c1bf88c59b47e52ff691f4157af0db55d09f820cb42"
     },
     "lands.json": {
-      "sha256": "49bc0240fb284a38d2b9ee38cd413a6ce9f0e4b69b52b5f5ba71c49d3d2d30d2"
+      "sha256": "6e733cc47e31205f38b55040ffd105cf14b43f9004d5aace932e6080e86a216b"
     },
     "goods.json": {
       "sha256": "80f33f769e91c97e79e19c750ec5058586056e9e5a8ed9a6f5c000edb9a960a1"
@@ -29,19 +29,19 @@
       "sha256": "1fcef7bf191b869ddb05ad91181a53d37f37451f12d030284f81b0c786801941"
     },
     "mine.json": {
-      "sha256": "a029daa09238175ae69013f4afc5bef7ef5b50770fdad4be2e58eb42af642751"
+      "sha256": "66ed9877ec879c7dde32a1d9cd0b24a3f9f513208d2978cd6c39a39a785c27b6"
     },
     "villagers.json": {
-      "sha256": "d5bc17937d364a43bbba4e4b40c7c82489e0153618c0ff2ff3d44c78bffca7cb"
+      "sha256": "f924299142a7cc732f1ebbc8fa35e24022902083f341e7ddca0f1d06a84fa44e"
     },
     "customers.json": {
       "sha256": "c9b1e88156864bdd855753b6ddb7b5f112e6716af0e1fafe0701b9910cbfd6c2"
     },
     "decorations.json": {
-      "sha256": "db6da0aac34a3c91fbcb7d47a7b6d07cd9423cf6cb5f83d36f31e2a78e7b982e"
+      "sha256": "0c7e4aab69f962b9c1a55cf61088a5e35d8966811011da0dd5af6a20d76efddc"
     },
     "panduan.json": {
-      "sha256": "d93933e1cec782b22ea650cf6177a7a936ccef5fae5bf2e8bb125864e3eb0c67"
+      "sha256": "df5e2b8a7458ab50e0e6bf849bc0916e302edcede61a4c334c7811f18607e6cf"
     }
   }
 }

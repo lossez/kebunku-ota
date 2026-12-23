@@ -4,5 +4,7 @@
   {"level": 10, "cost": 1200, "plots": 3},
   {"level": 14, "cost": 2500, "plots": 3},
   {"level": 18, "cost": 4500, "plots": 3},
-  {"level": 23, "cost": 7500, "plots": 3}
+  {"level": 23, "cost": 7500, "plots": 3},
+  {"level": 31, "cost": 12000, "plots": 3, "floating": true},
+  {"level": 35, "cost": 18000, "plots": 3, "floating": true}
 ]
